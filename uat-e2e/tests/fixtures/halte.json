@@ -1,0 +1,192 @@
+[
+ {
+  "halte_id": "BHI",
+  "nama": "Bundaran HI",
+  "lat": -6.1935,
+  "lng": 106.823,
+  "koridor_list": [
+   1
+  ]
+ },
+ {
+  "halte_id": "DKA",
+  "nama": "Dukuh Atas",
+  "lat": -6.201,
+  "lng": 106.8225,
+  "koridor_list": [
+   1,
+   4
+  ]
+ },
+ {
+  "halte_id": "HRM",
+  "nama": "Harmoni",
+  "lat": -6.1657,
+  "lng": 106.8204,
+  "koridor_list": [
+   1,
+   2
+  ]
+ },
+ {
+  "halte_id": "JND",
+  "nama": "Juanda",
+  "lat": -6.1668,
+  "lng": 106.83,
+  "koridor_list": [
+   2
+  ]
+ },
+ {
+  "halte_id": "MGR",
+  "nama": "Matraman",
+  "lat": -6.195,
+  "lng": 106.83,
+  "koridor_list": [
+   4
+  ]
+ },
+ {
+  "halte_id": "MNS",
+  "nama": "Monas",
+  "lat": -6.1757,
+  "lng": 106.823,
+  "koridor_list": [
+   1
+  ]
+ },
+ {
+  "halte_id": "S00",
+  "nama": "Salemba",
+  "lat": -6.2,
+  "lng": 106.8,
+  "koridor_list": [
+   5
+  ]
+ },
+ {
+  "halte_id": "S01",
+  "nama": "Sarinah",
+  "lat": -6.202,
+  "lng": 106.80199999999999,
+  "koridor_list": [
+   5
+  ]
+ },
+ {
+  "halte_id": "S02",
+  "nama": "Sawah Besar",
+  "lat": -6.204,
+  "lng": 106.804,
+  "koridor_list": [
+   5
+  ]
+ },
+ {
+  "halte_id": "S03",
+  "nama": "Semanggi",
+  "lat": -6.206,
+  "lng": 106.806,
+  "koridor_list": [
+   5
+  ]
+ },
+ {
+  "halte_id": "S04",
+  "nama": "Senayan",
+  "lat": -6.208,
+  "lng": 106.80799999999999,
+  "koridor_list": [
+   5
+  ]
+ },
+ {
+  "halte_id": "SEN",
+  "nama": "Senen",
+  "lat": -6.18,
+  "lng": 106.833,
+  "koridor_list": [
+   2,
+   4
+  ]
+ },
+ {
+  "halte_id": "S05",
+  "nama": "Setiabudi",
+  "lat": -6.21,
+  "lng": 106.81,
+  "koridor_list": [
+   5
+  ]
+ },
+ {
+  "halte_id": "S07",
+  "nama": "Simpang Cawang",
+  "lat": -6.214,
+  "lng": 106.814,
+  "koridor_list": [
+   5
+  ]
+ },
+ {
+  "halte_id": "S06",
+  "nama": "Slipi Petamburan",
+  "lat": -6.212,
+  "lng": 106.812,
+  "koridor_list": [
+   5
+  ]
+ },
+ {
+  "halte_id": "S08",
+  "nama": "Stasiun Jatinegara",
+  "lat": -6.216,
+  "lng": 106.816,
+  "koridor_list": [
+   5
+  ]
+ },
+ {
+  "halte_id": "S09",
+  "nama": "Sumur Batu",
+  "lat": -6.218,
+  "lng": 106.818,
+  "koridor_list": [
+   5
+  ]
+ },
+ {
+  "halte_id": "S10",
+  "nama": "Sunter Boulevard Barat",
+  "lat": -6.22,
+  "lng": 106.82,
+  "koridor_list": [
+   5
+  ]
+ },
+ {
+  "halte_id": "S11",
+  "nama": "Sunter Kelapa Gading",
+  "lat": -6.222,
+  "lng": 106.822,
+  "koridor_list": [
+   5
+  ]
+ },
+ {
+  "halte_id": "S12",
+  "nama": "Suryopranoto",
+  "lat": -6.224,
+  "lng": 106.824,
+  "koridor_list": [
+   5
+  ]
+ },
+ {
+  "halte_id": "TSP",
+  "nama": "Terminal Pulo Gadung",
+  "lat": -6.183,
+  "lng": 106.909,
+  "koridor_list": []
+ }
+]
