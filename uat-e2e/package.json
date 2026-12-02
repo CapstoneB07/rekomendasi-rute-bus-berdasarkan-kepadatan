@@ -1,0 +1,13 @@
+{
+  "name": "uat-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Acceptance test (Playwright) sisi pengguna kios rute bus; terpisah dari repo aplikasi.",
+  "scripts": {
+    "test": "playwright test --reporter=list",
+    "test:integrasi": "cd integrasi && ../../backend/venv/Scripts/python.exe -m pytest -v -p no:cacheprovider"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1"
+  }
+}

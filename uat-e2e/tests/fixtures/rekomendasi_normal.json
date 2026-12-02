@@ -1,0 +1,375 @@
+[
+ {
+  "skor": 0.275,
+  "primary_score": 0.58,
+  "total_jarak_meter": 5337.86,
+  "jumlah_transit": 1,
+  "estimasi_menit": 17,
+  "rata_kepadatan": 0.275,
+  "ranking_method": "primary_score_then_density_rerank",
+  "ranking_phase_1": {
+   "estimasi_menit": 17,
+   "total_jarak_meter": 5337.86,
+   "jumlah_transit": 1,
+   "time_norm": 1.0,
+   "distance_norm": 1.0,
+   "transfer_norm": 0.083,
+   "density_norm": 0.275,
+   "primary_score": 0.58,
+   "weights": {
+    "time": 0.3,
+    "distance": 0.2,
+    "transfer": 0.3,
+    "density": 0.2
+   }
+  },
+  "ranking_phase_2": {
+   "rata_kepadatan": 0.275,
+   "density_norm": 0.275
+  },
+  "segmen": [
+   {
+    "tipe": "naik",
+    "dari": "Harmoni",
+    "ke": "Senen",
+    "naik_di_id": "HRM",
+    "turun_di_id": "SEN",
+    "koridor_id": 2,
+    "nama_koridor": "2",
+    "naik_di": "Harmoni",
+    "turun_di": "Senen",
+    "kepadatan": 0.3,
+    "waktu_menit": 7,
+    "jarak_meter": 2573.1,
+    "jumlah_segmen": 2,
+    "segmen_detail": [
+     {
+      "dari_id": "HRM",
+      "ke_id": "JND",
+      "kepadatan": 0.3,
+      "waktu_menit": 3,
+      "jarak_meter": 1068.32
+     },
+     {
+      "dari_id": "JND",
+      "ke_id": "SEN",
+      "kepadatan": 0.3,
+      "waktu_menit": 4,
+      "jarak_meter": 1504.78
+     }
+    ],
+    "bus_rekomendasi": {
+     "bus_id": "B2-01",
+     "data_source": "generated",
+     "kepadatan": 0.3,
+     "kepadatan_raw": 0.3,
+     "label_kepadatan": "Sepi",
+     "kategori_kepadatan": "sepi",
+     "eta_menit": 2,
+     "urutan_kedatangan": 1,
+     "selection_score": 0.285,
+     "selection_reason": "bus_score",
+     "safe_density_threshold": 0.0,
+     "earliest_eta_menit": 2,
+     "extra_wait_menit": 0,
+     "extra_wait_norm": 0.0,
+     "estimated_passengers": 24.0,
+     "capacity": 80,
+     "candidate_count": 1,
+     "considered_candidate_count": 1,
+     "candidate_debug": [
+      {
+       "bus_id": "B2-01",
+       "eta_menit": 2,
+       "kepadatan": 0.3,
+       "score": 0.285
+      }
+     ],
+     "transfer_wait_menit": 7,
+     "leg_clock_detik": 28800,
+     "eta_sumber": "simulasi"
+    }
+   },
+   {
+    "tipe": "transit",
+    "transit_di": "Senen",
+    "transit_di_id": "SEN",
+    "dari_koridor": 2,
+    "ke_koridor": 4
+   },
+   {
+    "tipe": "naik",
+    "dari": "Senen",
+    "ke": "Dukuh Atas",
+    "naik_di_id": "SEN",
+    "turun_di_id": "DKA",
+    "koridor_id": 4,
+    "nama_koridor": "4",
+    "naik_di": "Senen",
+    "turun_di": "Dukuh Atas",
+    "kepadatan": 0.25,
+    "waktu_menit": 10,
+    "jarak_meter": 2764.77,
+    "jumlah_segmen": 2,
+    "segmen_detail": [
+     {
+      "dari_id": "SEN",
+      "ke_id": "MGR",
+      "kepadatan": 0.25,
+      "waktu_menit": 5,
+      "jarak_meter": 1700.58
+     },
+     {
+      "dari_id": "MGR",
+      "ke_id": "DKA",
+      "kepadatan": 0.25,
+      "waktu_menit": 5,
+      "jarak_meter": 1064.19
+     }
+    ],
+    "bus_rekomendasi": {
+     "bus_id": "B4-01",
+     "data_source": "generated",
+     "kepadatan": 0.25,
+     "kepadatan_raw": 0.25,
+     "label_kepadatan": "Sepi",
+     "kategori_kepadatan": "sepi",
+     "eta_menit": 6,
+     "urutan_kedatangan": 1,
+     "selection_score": 0.2375,
+     "selection_reason": "bus_score",
+     "safe_density_threshold": 0.0,
+     "earliest_eta_menit": 6,
+     "extra_wait_menit": 0,
+     "extra_wait_norm": 0.0,
+     "estimated_passengers": 20.0,
+     "capacity": 80,
+     "candidate_count": 1,
+     "considered_candidate_count": 1,
+     "candidate_debug": [
+      {
+       "bus_id": "B4-01",
+       "eta_menit": 6,
+       "kepadatan": 0.25,
+       "score": 0.2375
+      }
+     ],
+     "transfer_wait_menit": 10,
+     "leg_clock_detik": 29340,
+     "eta_sumber": "simulasi"
+    }
+   }
+  ],
+  "density_norm": 0.275,
+  "density_source": "selected_bus",
+  "kategori_kepadatan": "sepi",
+  "kategori_rank": 0
+ },
+ {
+  "skor": 0.88,
+  "primary_score": 0.176,
+  "total_jarak_meter": 3963.56,
+  "jumlah_transit": 0,
+  "estimasi_menit": 13,
+  "rata_kepadatan": 0.6,
+  "ranking_method": "primary_score_then_density_rerank",
+  "ranking_phase_1": {
+   "estimasi_menit": 10,
+   "total_jarak_meter": 3963.56,
+   "jumlah_transit": 0,
+   "time_norm": 0.0,
+   "distance_norm": 0.0,
+   "transfer_norm": 0.0,
+   "density_norm": 0.88,
+   "primary_score": 0.176,
+   "weights": {
+    "time": 0.3,
+    "distance": 0.2,
+    "transfer": 0.3,
+    "density": 0.2
+   }
+  },
+  "ranking_phase_2": {
+   "rata_kepadatan": 0.88,
+   "density_norm": 0.88
+  },
+  "segmen": [
+   {
+    "tipe": "naik",
+    "dari": "Harmoni",
+    "ke": "Dukuh Atas",
+    "naik_di_id": "HRM",
+    "turun_di_id": "DKA",
+    "koridor_id": 9,
+    "nama_koridor": "9",
+    "naik_di": "Harmoni",
+    "turun_di": "Dukuh Atas",
+    "kepadatan": 0.6,
+    "waktu_menit": 13,
+    "jarak_meter": 3963.56,
+    "jumlah_segmen": 3,
+    "segmen_detail": [
+     {
+      "dari_id": "HRM",
+      "ke_id": "MNS",
+      "kepadatan": 0.6,
+      "waktu_menit": 3,
+      "jarak_meter": 1148.5
+     },
+     {
+      "dari_id": "MNS",
+      "ke_id": "BHI",
+      "kepadatan": 0.6,
+      "waktu_menit": 4,
+      "jarak_meter": 1979.27
+     },
+     {
+      "dari_id": "BHI",
+      "ke_id": "DKA",
+      "kepadatan": 0.6,
+      "waktu_menit": 3,
+      "jarak_meter": 835.79
+     }
+    ],
+    "bus_rekomendasi": {
+     "bus_id": "B9-01",
+     "data_source": "generated",
+     "kepadatan": 0.6,
+     "kepadatan_raw": 0.6,
+     "label_kepadatan": "Sedang",
+     "kategori_kepadatan": "sedang",
+     "eta_menit": 4,
+     "urutan_kedatangan": 1,
+     "selection_score": 0.846,
+     "selection_reason": "bus_score",
+     "safe_density_threshold": 0.0,
+     "earliest_eta_menit": 4,
+     "extra_wait_menit": 0,
+     "extra_wait_norm": 0.2,
+     "estimated_passengers": 48.0,
+     "capacity": 80,
+     "candidate_count": 1,
+     "considered_candidate_count": 1,
+     "candidate_debug": [],
+     "transfer_wait_menit": 10,
+     "leg_clock_detik": 28800,
+     "eta_sumber": "simulasi"
+    }
+   }
+  ],
+  "density_norm": 0.88,
+  "density_source": "selected_bus",
+  "kategori_kepadatan": "sedang",
+  "kategori_rank": 2
+ },
+ {
+  "skor": 0.88,
+  "primary_score": 0.176,
+  "total_jarak_meter": 3963.56,
+  "jumlah_transit": 0,
+  "estimasi_menit": 10,
+  "rata_kepadatan": 0.88,
+  "ranking_method": "primary_score_then_density_rerank",
+  "ranking_phase_1": {
+   "estimasi_menit": 10,
+   "total_jarak_meter": 3963.56,
+   "jumlah_transit": 0,
+   "time_norm": 0.0,
+   "distance_norm": 0.0,
+   "transfer_norm": 0.0,
+   "density_norm": 0.88,
+   "primary_score": 0.176,
+   "weights": {
+    "time": 0.3,
+    "distance": 0.2,
+    "transfer": 0.3,
+    "density": 0.2
+   }
+  },
+  "ranking_phase_2": {
+   "rata_kepadatan": 0.88,
+   "density_norm": 0.88
+  },
+  "segmen": [
+   {
+    "tipe": "naik",
+    "dari": "Harmoni",
+    "ke": "Dukuh Atas",
+    "naik_di_id": "HRM",
+    "turun_di_id": "DKA",
+    "koridor_id": 1,
+    "nama_koridor": "1",
+    "naik_di": "Harmoni",
+    "turun_di": "Dukuh Atas",
+    "kepadatan": 0.88,
+    "waktu_menit": 10,
+    "jarak_meter": 3963.56,
+    "jumlah_segmen": 3,
+    "segmen_detail": [
+     {
+      "dari_id": "HRM",
+      "ke_id": "MNS",
+      "kepadatan": 0.88,
+      "waktu_menit": 3,
+      "jarak_meter": 1148.5
+     },
+     {
+      "dari_id": "MNS",
+      "ke_id": "BHI",
+      "kepadatan": 0.88,
+      "waktu_menit": 4,
+      "jarak_meter": 1979.27
+     },
+     {
+      "dari_id": "BHI",
+      "ke_id": "DKA",
+      "kepadatan": 0.88,
+      "waktu_menit": 3,
+      "jarak_meter": 835.79
+     }
+    ],
+    "bus_rekomendasi": {
+     "bus_id": "B1-02",
+     "data_source": "generated",
+     "kepadatan": 0.88,
+     "kepadatan_raw": 0.88,
+     "label_kepadatan": "Padat",
+     "kategori_kepadatan": "padat",
+     "eta_menit": 13,
+     "urutan_kedatangan": 2,
+     "selection_score": 0.846,
+     "selection_reason": "bus_score",
+     "safe_density_threshold": 0.0,
+     "earliest_eta_menit": 3,
+     "extra_wait_menit": 10,
+     "extra_wait_norm": 0.2,
+     "estimated_passengers": 70.4,
+     "capacity": 80,
+     "candidate_count": 2,
+     "considered_candidate_count": 2,
+     "candidate_debug": [
+      {
+       "bus_id": "B1-01",
+       "eta_menit": 3,
+       "kepadatan": 0.92,
+       "score": 0.874
+      },
+      {
+       "bus_id": "B1-02",
+       "eta_menit": 13,
+       "kepadatan": 0.88,
+       "score": 0.846
+      }
+     ],
+     "transfer_wait_menit": 10,
+     "leg_clock_detik": 28800,
+     "eta_sumber": "simulasi"
+    }
+   }
+  ],
+  "density_norm": 0.88,
+  "density_source": "selected_bus",
+  "kategori_kepadatan": "padat",
+  "kategori_rank": 2
+ }
+]
